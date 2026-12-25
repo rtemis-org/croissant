@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # A wide record set reads, validates, and loads in time linear in its fields.
-# spec: croissant/read-performance
 
 # Path of a Croissant document whose record set `wide` reads `n_fields`
 # columns of a CSV file, both written to `dir`.
@@ -51,7 +50,7 @@ wide_document <- function(dir, n_fields, n_rows = 10L) {
 }
 
 # The bound, 15 s, is about 1.9 ms per field, about 3.5 times the time
-# measured on an arm64 Mac (spec: croissant/read-performance#verification).
+# measured on an arm64 Mac.
 test_that("a record set of 8000 fields reads, validates, and loads within 15 s", {
   skip_on_cran()
   local_options(croissant.cache_dir = local_tempdir())

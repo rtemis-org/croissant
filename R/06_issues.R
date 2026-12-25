@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Issues found while reading and validating a document.
-# spec: croissant/read-write#issues
 #
 # Every check logs to one issue log, an environment, and continues, so a
 # single pass reports every problem. `as_issues()` turns the log into a

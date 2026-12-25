@@ -5,7 +5,6 @@
 # Generics that read a Croissant document: its data record sets, enumerations,
 # fields, files, and dataset-level metadata, and the issues of its validation,
 # as plain R values.
-# spec: croissant/accessors#functions
 
 # %% record_sets ----
 #' Record sets that hold data

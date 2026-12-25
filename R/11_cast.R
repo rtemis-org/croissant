@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Transforms and data types of field values.
-# spec: croissant/read-write#record-sets
 
 # R type of each data type, by the local name of its IRI. The first data type
 # of a field found here decides the cast; mlcroissant's EXPECTED_DATA_TYPES

@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # From JSON text to a Croissant document with canonical keys.
-# spec: croissant/read-write#json-ld-processing
 #
 # A document whose `@context` passes `is_croissant_context()` is canonicalized
 # by key lookup. Any other document is first compacted by `jsonld` against

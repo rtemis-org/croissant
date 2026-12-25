@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Structural checks of Croissant metadata.
-# spec: croissant/read-write#validation
 #
 # The checks follow those of mlcroissant 1.1.1 (structure_graph/nodes/*.py
 # and structure_graph/graph.py): mandatory and recommended properties,

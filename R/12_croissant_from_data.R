@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Croissant metadata for an R table.
-# spec: croissant/read-write#metadata-from-data
 
 # Croissant data type of each R column class, by the full class vector, so
 # that a class built on another (difftime on double, IDate on Date) has no

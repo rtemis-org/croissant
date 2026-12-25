@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # JSONPath on parsed JSON.
-# spec: croissant/read-write#record-sets
 #
 # The subset Croissant documents use: the root `$`, child keys (`.name`,
 # `['name']`), array indices (`[0]`, `[-1]`), wildcards (`[*]`, `.*`), and

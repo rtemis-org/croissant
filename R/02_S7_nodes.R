@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # S7 classes for the Croissant node types.
-# spec: croissant/read-write#node-classes
 #
 # Each class types the properties that mlcroissant 1.1.1 types on the same
 # node. Every other property of the node is kept in `other_properties`, keyed

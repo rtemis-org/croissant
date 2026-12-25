@@ -2,8 +2,6 @@
 # ::croissant::
 # 2026- EDG rtemis.org
 
-# spec: croissant/read-write#kaggle
-
 test_that("a Kaggle dataset is named by its slug or its URL", {
   expect_identical(kaggle_dataset("heptapod/titanic"), "heptapod/titanic")
   expect_identical(

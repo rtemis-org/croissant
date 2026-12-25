@@ -3,11 +3,10 @@
 # 2026- EDG rtemis.org
 
 # Hugging Face Hub datasets.
-# spec: croissant/read-write#hugging-face
 #
-# Paths and verification follow rtemis's contract (spec: rtemis/read-urls,
-# "Hugging Face datasets"), so that rtemis can call these functions in place
-# of its own: `hf://datasets/<owner>/<name>[@<revision>][/<file>]`, the Hub at
+# Paths and verification follow rtemis's contract, so that rtemis can call
+# these functions in place of its own:
+# `hf://datasets/<owner>/<name>[@<revision>][/<file>]`, the Hub at
 # `HF_ENDPOINT`, a revision resolved to a commit by the revision API, files
 # downloaded from `resolve/<commit>/`, and each file checked against the
 # listed size and LFS SHA-256 or git blob SHA-1. A token, from `HF_TOKEN` by

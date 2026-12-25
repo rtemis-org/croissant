@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Printed representations of the node classes.
-# spec: croissant/read-write#printing
 #
 # Each `repr()` method writes the class name, the node's `@id` or name, and its
 # description, then only the properties that are set, most informative first.

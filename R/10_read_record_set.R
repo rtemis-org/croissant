@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Records of a record set as a table.
-# spec: croissant/read-write#record-sets
 #
 # The procedure follows mlcroissant 1.1.1 (operation_graph/operations/*.py):
 # each field's source names an origin, a file or another record set; the

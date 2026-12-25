@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # JSON-LD context of the Croissant vocabulary.
-# spec: croissant/read-write#json-ld-processing
 #
 # A Croissant file names each property by a term of its `@context`. Every term
 # the package recognizes has exactly one definition, in `.croissant_terms`. A

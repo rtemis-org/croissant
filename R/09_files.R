@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Locating, downloading, extracting, and reading the files a dataset names.
-# spec: croissant/read-write#record-sets
 #
 # A relative `contentUrl` resolves against the location of the metadata
 # document. Downloads and extracted archives are kept under the cache

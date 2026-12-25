@@ -3,7 +3,6 @@
 # 2026- EDG rtemis.org
 
 # Kaggle datasets.
-# spec: croissant/read-write#kaggle
 
 # %% kaggle_dataset ----
 #' Kaggle dataset named by a slug or a dataset URL
